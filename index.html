@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bionica - Transformación Natural</title>
+    <style>
+        :root {
+            --primary-orange: #f26522;
+            --text-dark: #333;
+            --bg-light: #fffaf5;
+        }
+
+        body {
+            margin: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #fff;
+            color: var(--text-dark);
+            line-height: 1.6;
+        }
+
+        /* Hero Section */
+        .hero {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 40px 20px;
+            background: linear-gradient(180deg, var(--bg-light) 0%, #ffffff 100%);
+            text-align: center;
+        }
+
+        .product-image {
+            max-width: 100%;
+            width: 600px;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            margin-bottom: 30px;
+        }
+
+        h1 {
+            color: var(--primary-orange);
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+            max-width: 800px;
+        }
+
+        .tagline {
+            font-size: 1.2rem;
+            color: #666;
+            margin-bottom: 30px;
+        }
+
+        /* Botón de Compra */
+        .btn-buy {
+            background-color: var(--primary-orange);
+            color: white;
+            padding: 18px 40px;
+            font-size: 1.4rem;
+            font-weight: bold;
+            text-decoration: none;
+            border-radius: 50px;
+            transition: transform 0.3s, background-color 0.3s;
+            display: inline-block;
+            box-shadow: 0 4px 15px rgba(242, 101, 34, 0.4);
+            text-transform: uppercase;
+        }
+
+        .btn-buy:hover {
+            background-color: #d4541a;
+            transform: scale(1.05);
+        }
+
+        /* Vantagens (Beneficios) */
+        .features {
+            padding: 60px 20px;
+            max-width: 1000px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 25px;
+        }
+
+        .feature-card {
+            background: #fff;
+            padding: 20px;
+            border-left: 4px solid var(--primary-orange);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+        }
+
+        .feature-card h3 {
+            margin-top: 0;
+            color: var(--primary-orange);
+        }
+
+        /* Seção de Depoimentos (Testimonios) */
+        .testimonials {
+            background-color: var(--bg-light);
+            padding: 60px 20px;
+            text-align: center;
+        }
+
+        .testimonials h2 {
+            margin-bottom: 40px;
+            color: var(--text-dark);
+        }
+
+        .testimonial-grid {
+            max-width: 1100px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+        }
+
+        .quote-card {
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            font-style: italic;
+            position: relative;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.03);
+        }
+
+        .author {
+            display: block;
+            margin-top: 15px;
+            font-weight: bold;
+            font-style: normal;
+            color: var(--primary-orange);
+        }
+
+        footer {
+            text-align: center;
+            padding: 40px;
+            font-size: 0.9rem;
+            color: #999;
+        }
+
+        @media (max-width: 600px) {
+            h1 { font-size: 1.8rem; }
+            .product-image { width: 100%; }
+            .btn-buy { font-size: 1.1rem; padding: 15px 25px; }
+        }
+    </style>
+</head>
+<body>
+
+    <section class="hero">
+        <img src="Bionica.png" alt="Bionica - Adelgazamiento Natural" class="product-image">
+        
+        <h1>Lo que dicen nuestros clientes</h1>
+        <p class="tagline">La fórmula inteligente para lograr el cuerpo que siempre has querido.</p>
+        
+        <a href="https://wlb3i.doctormurin.com/l" class="btn-buy">¡Quiero adelgazar ya!</a>
+    </section>
+
+    <section class="features">
+        <div class="feature-card">
+            <h3>🔥 Quema Activa</h3>
+            <p>Acelera tu metabolismo basal para quemar grasa de forma constante, incluso descansando.</p>
+        </div>
+        <div class="feature-card">
+            <h3>🍽️ Adiós a los Antojos</h3>
+            <p>Reduce drásticamente la ansiedad por el dulce y el hambre entre comidas.</p>
+        </div>
+        <div class="feature-card">
+            <h3>⚡ Energía Total</h3>
+            <p>Aumenta tu enfoque y energía para rendir al máximo en tu día a día.</p>
+        </div>
+    </section>
+
+    <section class="testimonials">
+        <h2>Testimonios Reales</h2>
+        <div class="testimonial-grid">
+            <div class="quote-card">
+                "Mi energía cambió por completo y mi ropa me volvió a quedar. ¡Lo mejor es que ya no siento esa ansiedad por estar comiendo a cada rato!"
+                <span class="author">Mariana S. ⭐⭐⭐⭐⭐</span>
+            </div>
+            <div class="quote-card">
+                "¡Súper recomendado! Lo que más me sorprendió fue cómo controló mi apetito. Bionica fue el único que sí cumplió lo que prometió."
+                <span class="author">Ricardo A. ⭐⭐⭐⭐⭐</span>
+            </div>
+            <div class="quote-card">
+                "He bajado de peso de forma constante y me siento mucho más ligera. ¡De verdad que vale la pena para quienes buscan salud!"
+                <span class="author">Carla M. ⭐⭐⭐⭐⭐</span>
+            </div>
+        </div>
+        <br><br>
+        <a href="https://wlb3i.doctormurin.com/l" class="btn-buy">Aprovechar Oferta Exclusiva</a>
+    </section>
+
+    <footer>
+        <p>© 2024 Bionica Health - Todos los derechos reservados.</p>
+    </footer>
+
+</body>
+</html>
